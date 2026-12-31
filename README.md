@@ -18,10 +18,30 @@ This is the home of the documentation and the issue tracker for Timber & Terrain
 
 *In-game shots with Antimatter and Antimatter Shaders. Nothing was placed by hand.*
 
+## The extensions
+
+- **Homes**: Houses and towers invented one by one, each fitted to the hill it stands on.
+- **Villages**: Hill villages and hamlets with streets, a square, public buildings and villagers with real jobs.
+- **Dungeons**: Crypts and prisons with several floors, shortcuts, unique enemies and a boss waiting at the bottom.
+- **Ruins**: Abbeys and fortresses that time has brought down, each one collapsed in its own way.
+- **Islands**: Floating islands with gardens, waterfalls, crystals and hidden homes.
+- **Monuments**: Temples, colossi, arches and wonders whose shape the game invents, with cascades and life around them.
+- **Underground**: Hollow villages, living mines, ant cities and sculk cities under your feet.
+- **Roads**: Old bridges, roadside inns, toll gates and hill stairs, invented for the slope they stand on.
+- **Coast**: Lighthouses, shipwrecks and stilt harbours shaped by the shore they stand on.
+- **Castles**: Living castles that climb the hillside: walled wards, great halls, secret passages and a garrison.
+- **Nether**: Basalt citadels, piglin villages and bone shrines for the Nether.
+- **End**: Shattered cities, star observatories and drifting gates on the outer End islands.
+- **Camps**: Bandits, explorers, merchants, witches and hunters camping in the wild, in tents no two alike.
+- **T&T Studio**: the visual editor. Browse every design, preview it as a hologram and build it with a key. [Guide](https://github.com/Gnevoo/timber-and-terrain/wiki/Studio)
+
+![A house as a hologram, before building it](images/studio-2.jpg)
+
 ## Where to start
 
 - **Playing?** Read [Getting started](https://github.com/Gnevoo/timber-and-terrain/wiki/Getting-started).
 - **Making a modpack?** Read [Protection and loot](https://github.com/Gnevoo/timber-and-terrain/wiki/Protection-and-loot) and [Replacing structures](https://github.com/Gnevoo/timber-and-terrain/wiki/Replacing-structures).
+- **Want to see a design first?** Read about [T&T Studio](https://github.com/Gnevoo/timber-and-terrain/wiki/Studio).
 - **Designing your own buildings?** Read [Your first blueprint](https://github.com/Gnevoo/timber-and-terrain/wiki/Your-first-blueprint).
 - **Something broken, or a structure that looks odd?** [Open an issue](https://github.com/Gnevoo/timber-and-terrain/issues/new/choose). The seed and the coordinates are what helps most.
 
