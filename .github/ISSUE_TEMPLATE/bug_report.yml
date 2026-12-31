@@ -1,0 +1,28 @@
+name: 🐛 Bug report · Fallo
+description: Something crashes, looks wrong or does not work. / Algo se cierra, se ve mal o no funciona.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happens? · ¿Qué pasa?, description: English or Spanish. / En inglés o en español. }
+    validations: { required: true }
+  - type: dropdown
+    id: extension
+    attributes:
+      label: Which mod? · ¿Qué mod?
+      multiple: true
+      options: [Timber & Terrain (library), Homes, Villages, Dungeons, Ruins, Islands, Monuments, Underground, Roads, Coast, Castles, Nether, End, Camps, Not sure · No lo sé]
+    validations: { required: true }
+  - type: input
+    id: where
+    attributes: { label: Seed and coordinates · Semilla y coordenadas, description: "Use /seed and F3. With both I can see exactly the same structure you see.", placeholder: "-123456789, x 120 y 74 z -880" }
+  - type: input
+    id: versions
+    attributes: { label: Versions · Versiones, placeholder: "Minecraft 1.21.1, Timber & Terrain 0.1.0, Fabric Loader 0.20.1" }
+    validations: { required: true }
+  - type: textarea
+    id: log
+    attributes: { label: Crash report or log · Informe o registro, description: "Paste it here or attach logs/latest.log.", render: text }
+  - type: textarea
+    id: extra
+    attributes: { label: Screenshots and other mods · Capturas y otros mods }

@@ -1,0 +1,14 @@
+name: 💡 Idea
+description: A structure, an option or a detail you would like to see. / Una estructura, una opción o un detalle que te gustaría ver.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: Your idea · Tu idea }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: What would it add to the game? · ¿Qué aportaría al juego? }
+  - type: textarea
+    id: pictures
+    attributes: { label: Reference pictures · Imágenes de referencia, description: "Real buildings are the best reference. / Los edificios reales son la mejor referencia." }

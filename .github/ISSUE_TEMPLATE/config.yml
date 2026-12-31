@@ -1,0 +1,4 @@
+blank_issues_enabled: false
+contact_links:
+  - { name: 📖 Wiki, url: "https://github.com/Gnevoo/timber-and-terrain/wiki", about: Guides and answers to common questions. / Guías y dudas frecuentes. }
+  - { name: 💬 Discord, url: "https://discord.gg/bYCJXYBxtj", about: Questions and chat. / Preguntas y charla. }
